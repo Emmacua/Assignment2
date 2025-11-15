@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 2 – System Analysis & Usability Test (The Tower)</title>
+
+<style>
+
+  body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #2b2b2b;
+    margin: 0;
+    padding: 0;
+    line-height: 1.65;
+  }
+
+  .container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+  }
+
+  /* HEADINGS */
+  h1 {
+    font-size: 34px;
+    color: #0a1f44;
+    border-left: 8px solid #ffcc33;
+    padding-left: 12px;
+  }
+
+  h2 {
+    font-size: 26px;
+    margin-top: 40px;
+    color: #0a1f44;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #cccccc;
+  }
+
+  h3 {
+    font-size: 21px;
+    margin-top: 22px;
+    color: #16335b;
+  }
+
+  h4 {
+    font-size: 18px;
+    margin-top: 18px;
+    color: #244b7b;
+  }
+
+  /* CARD SECTIONS */
+  .card {
+    background: #ffffff;
+    padding: 22px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 1px solid #e5e5e5;
+  }
+
+  /* TABLE */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background: white;
+  }
+
+  th {
+    background: #0a1f44;
+    color: white;
+    padding: 12px;
+    font-size: 15px;
+    text-align: left;
+  }
+
+  td {
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    background: #fefefe;
+  }
+
+  tr:nth-child(even) td {
+    background: #f4f7fb;
+  }
+
+  /* IMAGES */
+  img {
+    width: 100%;
+    max-width: 880px;
+    border-radius: 6px;
+    margin: 15px 0;
+    border: 1px solid #cccccc;
+  }
+
+  /* LISTS */
+  ul {
+    padding-left: 25px;
+  }
+
+  /* NOTE */
+  .note {
+    background: #fff8d9;
+    padding: 10px;
+    border-left: 5px solid #ffcc33;
+    font-style: italic;
+    margin-top: 15px;
+  }
+
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <h1>Assignment 2: System Analysis and Usability Test</h1>
+
+  <p><strong>System Analyzed:</strong> The Tower (Student Newspaper) – 
+     <a href="https://cuatower.com/">https://cuatower.com/</a></p>
+  <p><strong>Topic:</strong> Locating campus perspectives on World War and the Vietnam War.</p>
+
+  <!-- PART 1 -->
+  <h2>Part 1: System Analysis Using Usability Framework</h2>
+
+  <div class="card">
+    <h3>Step 1: Inputs and Outputs</h3>
+    <p>This table demonstrates how user actions (inputs) generate system responses on The Tower website:</p>
+
+    <table>
+      <tr>
+        <th>User Input</th>
+        <th>System Output</th>
+      </tr>
+      <tr>
+        <td>Types “World War” into the search bar</td>
+        <td>Search results list relevant article titles and excerpts</td>
+      </tr>
+      <tr>
+        <td>Clicks “News” in the navigation menu</td>
+        <td>Displays a chronological list of recent News articles</td>
+      </tr>
+      <tr>
+        <td>Clicks an article title</td>
+        <td>Loads the full article with text, date, author, and images</td>
+      </tr>
+      <tr>
+        <td>Clicks “Print Edition” link</td>
+        <td>Opens or downloads the full PDF of that issue</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>Expanded Topic Context: WW & Vietnam War</h3>
+    <p>
+      Instructors often rely on campus newspapers to help students analyze how major historical events 
+      influenced college communities. Articles related to World War or the Vietnam War can offer:
+    </p>
+
+    <ul>
+      <li>Student reflections on U.S. involvement in the conflict</li>
+      <li>Campus reactions to the draft and military training</li>
+      <li>Protests, activism, and anti-war discussions</li>
+      <li>Editorial commentary expressing support or criticism</li>
+      <li>The social and psychological impact on student life</li>
+    </ul>
+
+    <p>
+      To design such lessons, teachers must be able to find content by decade or historical period.  
+      Because The Tower lacks year-based navigation or historical categories, these primary sources become 
+      difficult to locate, reducing usability for academic research.
+    </p>
+  </div>
+
+  <!-- HEURISTICS -->
+  <div class="card">
+    <h3>Step 2: Heuristic Evaluation</h3>
+
+    <h4>1. Visibility of System Status</h4>
+    <p>
+      Pages load quickly, but searches offer no loading indicators. A teacher searching for “Vietnam protests” 
+      receives no confirmation until results appear.
+    </p>
+
+    <h4>2. Match Between System & Real World</h4>
+    <p>
+      The website organizes articles like a modern newspaper—good for casual readers but not ideal for educators 
+      trying to browse by decade or historical period.
+    </p>
+
+    <h4>3. User Control & Freedom</h4>
+    <p>No way to refine search results or filter by year once a term is entered.</p>
+
+    <h4>4. Consistency & Standards</h4>
+    <p>Article layouts are uniform, making academic reading easier.</p>
+
+    <h4>5. Error Prevention</h4>
+    <p>The system does not help with misspellings (“Veitnam”) or show related searches.</p>
+
+    <h4>6. Recognition Over Recall</h4>
+    <p>
+      Teachers must remember search terms like “draft protests” because no browsing categories guide them.
+    </p>
+
+    <h4>7. Flexibility & Efficiency</h4>
+    <p>
+      Lacks critical researcher tools such as decade filters, sorting by oldest/newest, or thematic tags 
+      like “history” or “war.”
+    </p>
+
+    <h4>8. Aesthetic & Minimalist Design</h4>
+    <p>
+      The interface is clean and readable but minimal to the point of hiding important archival navigation tools.
+    </p>
+
+    <h4>9. Error Recovery</h4>
+    <p>Zero-result pages do not assist the user in reformulating their search.</p>
+
+    <h4>10. Help & Documentation</h4>
+    <p>No instructions or archive guide for locating historical material.</p>
+  </div>
+
+  <div class="card">
+    <h3>Step 3: Strengths & Weaknesses</h3>
+
+    <h4>Strengths</h4>
+    <ul>
+      <li>Consistent article layout supports academic reading and citation.</li>
+      <li>Clean, readable interface suitable for classroom discussions.</li>
+    </ul>
+
+    <h4>Weaknesses</h4>
+    <ul>
+      <li>No browsing by decade or historical theme, making WWII/Vietnam research difficult.</li>
+      <li>Search tool offers no filters, corrections, or related term suggestions.</li>
+    </ul>
+
+    <h4>Images</h4>
+    <img src="homepage.png" alt="Homepage Screenshot">
+    <img src="worldwar.png" alt="World war Search Screenshot">
+    <img src="article.png" alt="Article Screenshot">
+    <img src="printedition.png" alt="Print Edition Screenshot">
+    <br><br>
+    <a href="Articleedition.pdf" target="_blank">View Print Edition (PDF)</a>
+  </div>
+
+</div>
+</body>
+</html>
